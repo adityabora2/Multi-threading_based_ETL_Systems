@@ -1,0 +1,3 @@
+data_transfer1.py: 1.64 seconds
+data_transfer2.py: 1.71 seconds
+multithreading.py: 2.36 seconds

@@ -1,0 +1,8 @@
+[
+    {"_id":{"$oid":"67ac7509d241732969cb0ce9"},"name":"Alice","age":25},
+    {"_id":{"$oid":"67ac7509d241732969cb0cea"},"name":"Bob","age":30},
+    {"_id":{"$oid":"67ac7509d241732969cb0ceb"},"name":"Charlie","age":35},
+    {"_id":{"$oid":"67ac7509d241732969cb0cec"},"name":"David","age":40},
+    {"_id":{"$oid":"67ac7509d241732969cb0ced"},"name":"Eve","age":22},
+    {"_id":{"$oid":"67ac7509d241732969cb0cee"},"name":"Frank","age":29}
+]
